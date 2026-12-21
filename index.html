@@ -1,64 +1,246 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Diamond Sailing Service — luxury sailing and private Adriatic experiences from Dubrovnik." />
-    <title>Diamond Sailing Service</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Private and group sailing experiences from Dubrovnik to the Elaphiti Islands with skipper Dragan Ćuća." />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QNE3VY0LMK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QNE3VY0LMK');
+    </script>
+    <title>Diamond Sailing Service | Dubrovnik</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=c5eb5560" />
+    <link rel="stylesheet" href="platforms.css" />
+    <link rel="stylesheet" href="theme.css" />
+      <link rel="canonical" href="https://diamondsailingservice.com/" />
+      <link rel="stylesheet" href="contact.css?v=1" />
   </head>
-  <body>
-    <main class="page-shell">
-      <section class="hero" id="top">
-        <div class="hero-image" role="img" aria-label="Sailing boats on the Adriatic Sea"></div>
-        <div class="hero-overlay"></div>
-        <header class="site-header">
-          <a class="brand" href="#top" aria-label="Diamond Sailing Service home">
-            <span class="brand-mark">✦</span>
-            <span class="brand-name">DIAMOND SAILING SERVICE</span>
-          </a>
-          <a class="header-link" href="#contact">Contact us</a>
-        </header>
-        <div class="hero-content">
-          <p class="eyebrow">DUBROVNIK · ADRIATIC SEA</p>
-          <h1>Sail with<br /><em>Luxury and Adventure</em></h1>
-          <p class="hero-copy">Private sailing days, island escapes and unforgettable moments on the Adriatic.</p>
-          <a class="button button-light" href="#contact">Contact us <span>↗</span></a>
-        </div>
-        <div class="hero-bottom"><span>Diamond Sailing Service</span><span>Dubrovnik, Croatia</span></div>
-      </section>
+  <body class="ocean-core-theme">
+    <div class="announcement-bar">DUBROVNIK · ELAPHITI ISLANDS · ADRIATIC SEA</div>
 
-      <section class="contact-section" id="contact">
-        <div class="contact-intro">
-          <p class="eyebrow dark">GET IN TOUCH</p>
-          <h2>Drop us a line!</h2>
-          <p>Tell us what kind of day you have in mind and we will help you plan the right sailing experience.</p>
-          <div class="direct-links">
-            <a href="tel:+385919117436">+385 91 911 7436</a>
-            <a href="https://wa.me/385919117436" target="_blank" rel="noreferrer">Message us on WhatsApp</a>
-            <a href="mailto:diamondsailingservice@gmail.com">diamondsailingservice@gmail.com</a>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Diamond Sailing Service home">
+        <img class="brand-logo header-logo" src="https://dubrovnikyachttour.com/public/assets/diamond-sailing-service-logo.png" alt="Diamond Sailing Service" />
+        <span class="brand-copy"><strong>DIAMOND</strong><small>SAILING SERVICE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" data-nav aria-label="Main navigation">
+        <a href="#tours">Tours</a>
+        <a href="#experience">Experience</a>
+        <a href="#guides">Sailing Guides</a>
+        <a href="#journal">Blog / Journal</a>
+        <a href="#stay">Stay in Dubrovnik</a>
+        <a class="nav-book" href="#book">Direct Reservation <span>!</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://dubrovnikyachttour.com/public/assets/hero-poster.jpg" aria-hidden="true">
+          <source src="https://dubrovnikyachttour.com/public/assets/sea-journey.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-content shell">
+          <p class="eyebrow light">DIAMOND SAILING SERVICE · DUBROVNIK</p>
+          <h1 id="hero-title">The Adriatic<br /><em>at its most alive.</em></h1>
+          <p class="hero-lede">Leave the harbour behind. Find your own horizon, your own swim, your own unforgettable day at sea.</p>
+          <div class="hero-actions">
+            <a class="button button-solid" href="#book">Plan your day <span>↗</span></a>
+            <a class="button button-ghost" href="#experience">Discover the experience <span>↓</span></a>
           </div>
         </div>
-        <form class="contact-form" id="contact-form">
-          <label for="name">Name</label>
-          <input id="name" name="name" autocomplete="name" required />
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required />
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-          <button class="button button-dark" type="submit">Send enquiry <span>↗</span></button>
-          <p class="form-note" id="form-note" aria-live="polite"></p>
-        </form>
+        <div class="hero-footer shell">
+          <span>Private &amp; group sailing</span>
+          <span>Skipper Dragan Ćuća · 20+ years at sea</span>
+          <span>Scroll to explore ↓</span>
+        </div>
+        <div class="direct-offer-card" role="note">
+          <span class="offer-label">DIRECT RESERVATION BENEFIT</span>
+          <strong>Book directly and ask about a special discount.</strong>
+          <p>Contact Dragan for availability and your personal direct-booking offer.</p>
+          <a class="button button-solid" href="#book">Make a direct reservation <span>↗</span></a>
+        </div>
       </section>
 
-      <footer class="site-footer">
-        <span>© <span id="year"></span> Diamond Sailing Service</span>
-        <a href="#top">Back to top ↑</a>
-      </footer>
+      <section class="intro section shell" id="experience">
+        <div class="section-kicker"><span>01</span><span>THE EXPERIENCE</span></div>
+        <div class="intro-grid">
+          <h2>A day that feels<br /><em>farther than a day.</em></h2>
+          <div class="intro-copy">
+            <p class="large-copy">From Dubrovnik, we set a slower course through the Elaphiti Islands — where clear water, quiet coves and warm wind turn a simple boat trip into a story you keep telling.</p>
+            <p>Whether you want a private yacht day for your family or an easy-going group adventure with new people, every route is shaped by the sea, the weather and the way you want to spend your time.</p>
+            <a class="text-link" href="#journal">Read the experience blog <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="guides section shell" id="guides">
+        <div class="section-heading">
+          <div class="section-kicker"><span>GUIDES</span><span>SAILING GUIDES</span></div>
+          <h2>Feel ready for<br /><em>your day at sea.</em></h2>
+        </div>
+        <p class="guides-lede">Simple answers for first-time sailors, curious guests and anyone who wants to feel more at ease on the Adriatic.</p>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <span class="guide-number">01</span>
+            <h3>What Is Sailing?</h3>
+            <p>A sailing day is a chance to move with the wind, read the sea and discover the coast from a different perspective.</p>
+            <a class="text-link" href="#experience">Explore the experience <span>↗</span></a>
+          </article>
+          <article class="guide-card">
+            <span class="guide-number">02</span>
+            <h3>Your First Time at Sea</h3>
+            <p>You do not need sailing experience. Begin with a calm introduction, simple instructions and time to settle into the rhythm of the boat.</p>
+            <a class="text-link" href="#tours">Choose your day <span>↗</span></a>
+          </article>
+          <article class="guide-card">
+            <span class="guide-number">03</span>
+            <h3>Feeling Nervous on the Water?</h3>
+            <p>Feeling unsure is normal. Tell the skipper before departure so your day can begin gently, with clear guidance and room to feel comfortable.</p>
+            <a class="text-link" href="#book">Talk to Dragan <span>↗</span></a>
+          </article>
+          <article class="guide-card">
+            <span class="guide-number">04</span>
+            <h3>How to Feel Comfortable on Board</h3>
+            <p>Wear comfortable layers, protect yourself from the sun, keep one hand free when moving and follow the skipper’s guidance.</p>
+            <a class="text-link" href="#book">Plan your day <span>↗</span></a>
+          </article>
+          <article class="guide-card">
+            <span class="guide-number">05</span>
+            <h3>What You Can Learn and See</h3>
+            <p>Learn the basics of life on board while seeing Dubrovnik, quiet coves, islands and the changing Adriatic light.</p>
+            <a class="text-link" href="#experience">See the route <span>↗</span></a>
+          </article>
+          <article class="guide-card">
+            <span class="guide-number">06</span>
+            <h3>What to Expect During a Sailing Day</h3>
+            <p>From meeting point to return, the day is shaped around the weather, the route and the time you want to spend swimming, exploring or relaxing.</p>
+            <a class="text-link" href="#book">Make a reservation <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="tours section shell" id="tours">
+        <div class="section-heading">
+          <div class="section-kicker"><span>02</span><span>CHOOSE YOUR DAY</span></div>
+          <h2>Two ways to meet<br /><em>the open sea.</em></h2>
+        </div>
+        <div class="tour-grid">
+          <article class="tour-card tour-private">
+            <div class="tour-image"><img src="https://dubrovnikyachttour.com/public/assets/sailing-away.jpg" alt="Sailing across the Adriatic near Dubrovnik" loading="lazy" /><span class="card-index">01 / PRIVATE</span></div>
+            <div class="tour-card-body">
+              <p class="eyebrow">YOUR BOAT. YOUR PEOPLE. YOUR RHYTHM.</p>
+              <h3>Private Tours</h3>
+              <p>A yacht day for one family, one group of friends or one special occasion. Choose the pace, the swim stops, the music and the places you want to remember.</p>
+              <a class="text-link" href="#book">Ask about a private day <span>↗</span></a>
+            </div>
+          </article>
+          <article class="tour-card tour-group">
+            <div class="tour-image"><img src="https://dubrovnikyachttour.com/public/assets/group-guests.jpg" alt="Guests enjoying a full sailing day together" loading="lazy" /><span class="card-index">02 / GROUP</span></div>
+            <div class="tour-card-body">
+              <p class="eyebrow">NEW PEOPLE. SHARED MEMORIES. ONE SEA.</p>
+              <h3>Group Tours</h3>
+              <p>Come aboard ready to meet people, swap stories and spend a full day between islands, swimming spots and the blue horizon of the Adriatic.</p>
+              <a class="text-link" href="#book">Find your sailing day <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Sailing destinations">
+        <div class="marquee-track"><span>Dubrovnik</span><b>✦</b><span>Elaphiti Islands</span><b>✦</b><span>Blue Cave</span><b>✦</b><span>Adriatic Sea</span><b>✦</b><span>Dubrovnik</span><b>✦</b><span>Elaphiti Islands</span></div>
+      </section>
+
+      <section class="story section shell" id="journal">
+        <div class="section-kicker"><span>03</span><span>BLOG / JOURNAL</span></div>
+        <div class="story-grid">
+          <div class="story-heading"><h2>See what<br /><em>stays with you.</em></h2><p>Sunlight on the water. A quiet cove. Lunch beside the sea. The moment you stop checking the time.</p></div>
+          <div class="story-feature"><img src="https://dubrovnikyachttour.com/public/assets/lighthouse.jpg" alt="Lighthouse on the rocky Adriatic coast" loading="lazy" /><div class="feature-caption"><span>01 / PLACES</span><strong>Every island has a different kind of silence.</strong></div></div>
+        </div>
+        <div class="journal-grid">
+          <article><img src="https://dubrovnikyachttour.com/public/assets/swimming-snorkelling.jpg" alt="Swimming and snorkelling in clear water" loading="lazy" /><span>02 / ON THE WATER</span><h3>Come as you are. The sea does the rest.</h3></article>
+          <article><img src="https://dubrovnikyachttour.com/public/assets/coastal-dining.jpg" alt="Lunch by the sea" loading="lazy" /><span>03 / TASTE</span><h3>Good food tastes better with salt in the air.</h3></article>
+          <article><img src="https://dubrovnikyachttour.com/public/assets/guests-on-board.jpg" alt="Guests relaxing together on a sailing boat" loading="lazy" /><span>04 / GUEST STORIES</span><h3>Different people. The same day to remember.</h3></article>
+        </div>
+      </section>
+
+      <section class="visual-break">
+        <img src="https://dubrovnikyachttour.com/public/assets/adriatic-horizon.jpg" alt="Wide Adriatic horizon near Dubrovnik" loading="lazy" />
+        <div class="visual-break-copy"><span>THE VIEW FROM HERE</span><strong>There is more<br />out there.</strong></div>
+      </section>
+
+      <section class="stay section shell" id="stay">
+        <div class="stay-image"><img src="https://dubrovnikyachttour.com/public/assets/dubrovnik-coast.jpg" alt="Dubrovnik coastline from the sea" loading="lazy" /></div>
+        <div class="stay-copy"><div class="section-kicker"><span>04</span><span>BEFORE THE BOAT</span></div><h2>Stay in Dubrovnik.<br /><em>Wake up near the sea.</em></h2><p>Planning your sailing day starts before you reach the pier. Discover where to stay, how to reach our meeting point and how to make space in your Dubrovnik itinerary for the day you will talk about most.</p><a class="button button-dark" href="#contact">Explore the Dubrovnik guide <span>↗</span></a></div>
+      </section>
+
+      <section class="skipper section shell" id="skipper">
+        <div class="skipper-copy"><div class="section-kicker"><span>05</span><span>THE PERSON BEHIND THE HELM</span></div><h2>Meet skipper<br /><em>Dragan Ćuća.</em></h2><p class="large-copy">More than 20 years of experience in sailing and yachting tours, and an instinct for finding the right place to slow down.</p><p>Dragan knows the islands, the changing light and the small details that make a day on the water feel effortless. You bring the people. He brings the experience.</p><a class="text-link" href="#book">Contact Dragan <span>↗</span></a></div>
+        <div class="skipper-image"><img src="https://dubrovnikyachttour.com/public/assets/skipper-at-the-helm.jpg" alt="Skipper Dragan Ćuća at the helm" loading="lazy" /><span>DRAGAN ĆUĆA<br />SKIPPER · DUBROVNIK</span></div>
+      </section>
+
+      <section class="booking section" id="book">
+        <div class="booking-inner shell"><div class="section-kicker light"><span>06</span><span>MAKE IT YOUR DAY</span></div><h2>Ready to leave<br /><em>the shore behind?</em></h2><p class="booking-lede">Use direct reservations to ask about availability, a special discount and the right sailing day for your group.</p><div class="booking-actions"><a class="button button-solid" href="tel:+385919117436">Direct Reservation <span>↗</span></a><a class="button button-outline-light" href="https://wa.me/385919117436" target="_blank" rel="noreferrer">WhatsApp <span>↗</span></a></div><div class="booking-contact"><div><span>MEETING POINT</span><strong>Lapadska obala 7<br />20000 Dubrovnik, Croatia</strong></div><div><span>DIRECT CONTACT</span><strong><a href="tel:+385919117436">+385 91 911 7436</a><br /><a class="contact-email" href="mailto:contact@dubrovnikyachttour.com">contact@dubrovnikyachttour.com &#8599;</a></strong></div></div></div>
+      </section>
+
+      <section class="contact section shell" id="contact">
+  <div class="section-kicker"><span>07</span><span>CONTACT</span></div>
+  <div class="contact-grid">
+    <div class="contact-intro">
+      <h2>Tell us what<br /><em>you imagine.</em></h2>
+      <p class="large-copy">A private escape, a full group day or simply a first question about sailing — Dragan will help you choose the right way onto the water.</p>
+      <div class="contact-direct">
+        <a href="tel:+385919117436">Call Dragan: +385 91 911 7436</a>
+        <a href="https://wa.me/385919117436" target="_blank" rel="noreferrer">WhatsApp Dragan</a>
+        <a href="mailto:contact@dubrovnikyachttour.com">contact@dubrovnikyachttour.com</a>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <label>Full name
+        <input name="name" autocomplete="name" maxlength="100" required />
+      </label>
+      <label>Email address
+        <input type="email" name="email" autocomplete="email" maxlength="254" required />
+      </label>
+      <label>Phone number
+        <input type="tel" name="phone" autocomplete="tel" maxlength="40" />
+      </label>
+      <label>Tour
+        <select name="tour" required>
+          <option value="">Choose a tour</option>
+          <option value="Private tour">Private tour</option>
+          <option value="Group tour">Group tour</option>
+          <option value="Not sure yet">Not sure yet</option>
+        </select>
+      </label>
+      <label>Preferred date
+        <input type="date" name="date" />
+      </label>
+      <label>Your message
+        <textarea name="message" maxlength="3000" required placeholder="Tell us about your group and the day you have in mind."></textarea>
+      </label>
+      <label class="contact-honeypot" aria-hidden="true">Leave this field empty
+        <input name="website" tabindex="-1" autocomplete="off" />
+      </label>
+      <button class="button button-dark contact-submit" type="submit">Send enquiry <span>&#8599;</span></button>
+      <p class="contact-status" id="contact-status" aria-live="polite"></p>
+      <p class="contact-note">This is an enquiry, not a confirmed reservation. Dragan will reply to discuss availability.</p>
+    </form>
+  </div>
+</section>
     </main>
-    <script src="script.js"></script>
+
+    <footer class="site-footer"><div class="shell footer-grid"><a class="brand footer-brand" href="#top"><img class="brand-logo" src="https://dubrovnikyachttour.com/public/assets/diamond-sailing-service-logo.png" alt="Diamond Sailing Service" /><span class="brand-copy"><strong>DIAMOND</strong><small>SAILING SERVICE</small></span></a><div><span class="footer-label">DUBROVNIK · CROATIA</span><p>Private and group sailing<br />through the Elaphiti Islands.</p></div><div><span class="footer-label">DIRECT CONTACT</span><p><a href="tel:+385919117436">+385 91 911 7436</a><br /><a class="contact-email" href="mailto:contact@dubrovnikyachttour.com">contact@dubrovnikyachttour.com &#8599;</a></p></div><div class="footer-trust"><span class="footer-label">TRUST STANDARD</span><img src="https://raw.githubusercontent.com/platinumcarwash30-del/PLATINUM-CORE-777/main/assets/logo-platinum-core-777.png" alt="PLATINUM CORE 777" loading="lazy" /><strong>TRUSTED &amp; VERIFIED BY PLATINUM CORE 777</strong><p>OPERATING UNDER PLATINUM CORE 777 STANDARDS · REVIEWED BY CORE REVIEW</p></div></div><div class="shell footer-bottom"><span>© <span data-year></span> Diamond Sailing Service</span><span>Built for the Adriatic.</span></div></footer>
+    <script src="script.js?v=bf35a4ad"></script>
+      <script src="contact.js?v=1"></script>
   </body>
 </html>
