@@ -68,3 +68,20 @@ body:has(#guides:target) .main-nav a[href="#guides"]{color:var(--sea);border-col
   .contact-form{width:100%;max-width:100%}
   .contact-form input,.contact-form select,.contact-form textarea{min-width:0}
 }
+
+
+/* Brand visibility and New Year direct-booking offer */
+.site-header .header-logo{width:70px;height:70px;flex-basis:70px;padding:4px;box-shadow:0 6px 22px rgba(0,0,0,.26)}
+.discount-cloud{z-index:4;max-width:min(370px,calc(100% - 36px));padding:13px 17px 13px 13px;border-radius:52px;box-shadow:0 18px 48px rgba(0,0,0,.3)}
+.discount-cloud .cloud-dot{width:35px;height:35px;flex:0 0 35px;font:800 12px var(--mono)}
+.discount-cloud strong{display:block;font-size:11px;letter-spacing:.1em}
+.discount-cloud small{display:block;font-size:14px;line-height:1.08;max-width:220px}
+.discount-popover{z-index:5;width:min(320px,calc(100% - 36px));right:6.5%;border-radius:18px;padding:20px 20px 18px}
+.discount-popover strong{display:block}
+.discount-popover a{display:inline-block;padding-bottom:4px;border-bottom:1px solid var(--gold)}
+@media (max-width:850px){
+  .site-header .header-logo{width:60px;height:60px;flex-basis:60px;padding:3px}
+  .discount-cloud{right:18px;bottom:116px;max-width:calc(100% - 36px);padding:10px 12px 10px 10px}
+  .discount-cloud small{font-size:12px;max-width:170px}
+  .discount-popover{right:18px;bottom:23px;width:calc(100% - 36px)}
+}
