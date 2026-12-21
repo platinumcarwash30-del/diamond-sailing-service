@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Diamond Sailing Service — luxury sailing and private Adriatic experiences from Dubrovnik." />
+    <title>Diamond Sailing Service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" id="top">
+        <div class="hero-image" role="img" aria-label="Sailing boats on the Adriatic Sea"></div>
+        <div class="hero-overlay"></div>
+        <header class="site-header">
+          <a class="brand" href="#top" aria-label="Diamond Sailing Service home">
+            <span class="brand-mark">✦</span>
+            <span class="brand-name">DIAMOND SAILING SERVICE</span>
+          </a>
+          <a class="header-link" href="#contact">Contact us</a>
+        </header>
+        <div class="hero-content">
+          <p class="eyebrow">DUBROVNIK · ADRIATIC SEA</p>
+          <h1>Sail with<br /><em>Luxury and Adventure</em></h1>
+          <p class="hero-copy">Private sailing days, island escapes and unforgettable moments on the Adriatic.</p>
+          <a class="button button-light" href="#contact">Contact us <span>↗</span></a>
+        </div>
+        <div class="hero-bottom"><span>Diamond Sailing Service</span><span>Dubrovnik, Croatia</span></div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-intro">
+          <p class="eyebrow dark">GET IN TOUCH</p>
+          <h2>Drop us a line!</h2>
+          <p>Tell us what kind of day you have in mind and we will help you plan the right sailing experience.</p>
+          <div class="direct-links">
+            <a href="tel:+385919117436">+385 91 911 7436</a>
+            <a href="https://wa.me/385919117436" target="_blank" rel="noreferrer">Message us on WhatsApp</a>
+            <a href="mailto:diamondsailingservice@gmail.com">diamondsailingservice@gmail.com</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="button button-dark" type="submit">Send enquiry <span>↗</span></button>
+          <p class="form-note" id="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <footer class="site-footer">
+        <span>© <span id="year"></span> Diamond Sailing Service</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
