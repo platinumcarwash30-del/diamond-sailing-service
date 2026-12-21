@@ -58,3 +58,13 @@ body:has(#guides:target) .main-nav a[href="#guides"]{color:var(--sea);border-col
 .main-nav > a[href="#journal"]{position:static;border:1px solid rgba(255,255,255,.34);border-radius:0;background:var(--navy);color:#fff;padding:10px 13px;box-shadow:none;transform:none;top:auto;left:auto}
 .main-nav > a[href="#journal"]:hover,.main-nav > a[href="#journal"].active{color:var(--sea);border-color:var(--sea);background:var(--navy);box-shadow:0 0 18px rgba(100,198,211,.2)}
 @media (max-width:850px){.main-nav > a[href="#journal"]{padding:9px 12px}}
+
+
+/* Mobile stability guard: prevent horizontal overflow on narrow screens. */
+@media (max-width:850px){
+  html,body{overflow-x:hidden}
+  .hero-content,.booking-inner{min-width:0}
+  .hero-video{object-position:center center}
+  .contact-form{width:100%;max-width:100%}
+  .contact-form input,.contact-form select,.contact-form textarea{min-width:0}
+}
