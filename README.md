@@ -1,3 +1,11 @@
 # Diamond Sailing Service
 
-Identical GitHub Pages copy of the finished Dubrovnik Yacht Tour / Diamond Sailing Service site. The source repository and domain remain unchanged.
+Production GitHub Pages copy of the Diamond Sailing Service site for `diamondsailingservice.com`.
+
+- Custom domain: `diamondsailingservice.com`
+- Publishing source: `main` branch, repository root
+- Canonical URL: `https://diamondsailingservice.com/`
+- Sitemap: `https://diamondsailingservice.com/sitemap.xml`
+- Contact form: shared Diamond Sailing Service API
+
+The site keeps clean root URLs and a responsive mobile layout. Image assets are currently served from the established source site and will be copied locally in the next content pass.
